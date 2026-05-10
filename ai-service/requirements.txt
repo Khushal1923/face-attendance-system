@@ -1,0 +1,6 @@
+flask
+flask-cors
+opencv-contrib-python>=4.10.0.84
+numpy
+Pillow
+requests
